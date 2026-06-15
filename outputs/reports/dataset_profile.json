@@ -1,0 +1,14 @@
+{
+  "row_count": 396030,
+  "column_count": 27,
+  "memory_usage": 394712163,
+  "duplicate_count": 0,
+  "target_distribution": {
+    "Fully Paid": 318357,
+    "Charged Off": 77673
+  },
+  "target_distribution_percent": {
+    "Fully Paid": 80.39,
+    "Charged Off": 19.61
+  }
+}

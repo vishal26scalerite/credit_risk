@@ -1,0 +1,30 @@
+{
+  "logistic_regression": {
+    "solver": "lbfgs",
+    "class_weight": null,
+    "C": 1.0
+  },
+  "decision_tree": {},
+  "random_forest": {
+    "n_estimators": 120,
+    "min_samples_leaf": 100,
+    "max_features": null,
+    "max_depth": null
+  },
+  "xgboost": {
+    "tuning_error": "A worker process managed by the executor was unexpectedly terminated. This could be caused by a segmentation fault while calling the function or by an excessive memory usage causing the Operating System to kill the worker.\n\nDetailed tracebacks of the workers should have been printed to stderr in the executor process if faulthandler was not disabled."
+  },
+  "lightgbm": {
+    "subsample": 0.7,
+    "num_leaves": 63,
+    "n_estimators": 350,
+    "learning_rate": 0.01,
+    "colsample_bytree": 0.85
+  },
+  "catboost": {
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 1,
+    "iterations": 350,
+    "depth": 6
+  }
+}

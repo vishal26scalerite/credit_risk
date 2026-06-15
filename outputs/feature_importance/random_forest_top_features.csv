@@ -1,0 +1,26 @@
+model,feature,importance
+random_forest,cat__zip3_008,0.1222413939589055
+random_forest,cat__zip3_295,0.12136157630964049
+random_forest,cat__zip3_051,0.1169754445480813
+random_forest,cat__zip3_866,0.11205144621553696
+random_forest,cat__zip3_116,0.1099731493000605
+random_forest,cat__zip3_937,0.10232964208954101
+random_forest,num__int_rate,0.06751968382230727
+random_forest,cat__grade_A,0.02730552225090081
+random_forest,num__term_months,0.023737397102750815
+random_forest,cat__grade_B,0.019633136966715512
+random_forest,num__loan_to_income,0.01894505668377402
+random_forest,num__dti,0.013945084674846332
+random_forest,num__installment_to_monthly_income,0.013430731221153286
+random_forest,cat__grade_E,0.010267462959321016
+random_forest,num__credit_stress_index,0.009564140973562096
+random_forest,num__annual_inc,0.007960924747588452
+random_forest,cat__grade_D,0.007501138054514942
+random_forest,cat__grade_C,0.005150405887894133
+random_forest,num__mort_acc,0.0049592886490896215
+random_forest,num__revol_util,0.004935310533877024
+random_forest,num__installment,0.00473870363927123
+random_forest,num__loan_amnt,0.004595774140579766
+random_forest,cat__verification_status_Not Verified,0.003834631021770185
+random_forest,num__revol_bal_income_ratio,0.0036281220716165223
+random_forest,num__revol_bal,0.003356750132368835

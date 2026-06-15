@@ -1,0 +1,7 @@
+probability_lower,probability_upper,risk_grade,recommendation
+0.0,0.05,A,Approve
+0.05,0.1,B,Approve
+0.1,0.15,C,Approve
+0.15,0.2,D,Manual Review
+0.2,0.25,E,Manual Review
+0.25,1.0,F,Reject

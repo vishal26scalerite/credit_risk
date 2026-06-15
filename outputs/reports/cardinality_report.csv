@@ -1,0 +1,16 @@
+feature,unique_values
+address,393700
+emp_title,173106
+title,48817
+earliest_cr_line,684
+issue_d,115
+sub_grade,35
+purpose,14
+emp_length,12
+grade,7
+home_ownership,6
+verification_status,3
+application_type,3
+term,2
+loan_status,2
+initial_list_status,2

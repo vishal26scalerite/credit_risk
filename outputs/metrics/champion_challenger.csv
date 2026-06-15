@@ -1,0 +1,4 @@
+model,role,pr_auc_default,roc_auc,brier_score,explainability,deployment_complexity,rationale
+logistic_regression,Champion,0.7830790694560574,0.9080578484918225,0.122987990802875,High,Low,Strong baseline; easiest to explain and deploy.
+random_forest,Challenger,0.7724895883581908,0.9049549902735892,0.13248916899158286,Medium,Medium,Robust ensemble with moderate explainability.
+decision_tree,Challenger,0.7033528526301516,0.8918180372603276,0.13040935090893277,Medium,Low,Readable nonlinear baseline but can be unstable.

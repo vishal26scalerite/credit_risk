@@ -1,0 +1,12 @@
+{
+  "input_file": "C:\\Users\\ASUS\\Downloads\\logistic_regression.csv",
+  "output_dir": "outputs",
+  "rows": 396030,
+  "features": 34,
+  "models": [
+    "logistic_regression",
+    "decision_tree",
+    "random_forest"
+  ],
+  "best_model_by_pr_auc": "logistic_regression"
+}

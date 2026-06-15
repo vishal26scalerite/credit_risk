@@ -1,0 +1,18 @@
+{
+  "input_file": "C:\\Users\\ASUS\\Downloads\\logistic_regression.csv",
+  "output_dir": "outputs",
+  "rows": 396030,
+  "features": 38,
+  "models": [
+    "logistic_regression",
+    "decision_tree",
+    "random_forest"
+  ],
+  "best_model_by_pr_auc": "logistic_regression",
+  "skipped_models": [
+    "xgboost (package not installed)",
+    "lightgbm (package not installed)",
+    "catboost (package not installed)"
+  ],
+  "tuning_enabled": false
+}
