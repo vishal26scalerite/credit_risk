@@ -1,0 +1,39 @@
+feature,type,source,engineered,missing,missing_percentage,mutual_information,vif,selected,business_interpretation
+loan_amnt,numeric,raw,False,0,0.0,0.03550352672475343,83.51423281019525,True,Requested loan principal.
+term_months,numeric,term,True,0,0.0,0.0,7.272474089542382,True,Loan repayment term in months.
+int_rate,numeric,raw,False,0,0.0,0.044639600081640696,2.39209461693764,True,Loan interest rate.
+installment,numeric,raw,False,0,0.0,0.013571182520049296,73.25325301470181,True,Monthly loan installment.
+annual_inc,numeric,raw,False,0,0.0,0.010656583807372888,2.89245008202985,True,Borrower annual income.
+dti,numeric,raw,False,0,0.0,0.013857810517554192,inf,True,Debt-to-income ratio.
+open_acc,numeric,raw,False,0,0.0,0.0,2.1068498122358887,True,Number of open credit accounts.
+pub_rec,numeric,raw,False,0,0.0,0.0,4.946276919042575,True,Number of public records.
+revol_bal,numeric,raw,False,0,0.0,0.0010594974077251518,3.225903846652202,True,Revolving credit balance.
+revol_util,numeric,raw,False,1,0.1,0.014622564602496668,inf,True,Revolving utilization percentage.
+total_acc,numeric,raw,False,0,0.0,0.0041819231224458076,2.2783618944125124,True,Total number of credit accounts.
+mort_acc,numeric,raw,False,81,8.1,0.0,2.1296073635055155,True,Number of mortgage accounts.
+pub_rec_bankruptcies,numeric,raw,False,0,0.0,0.0044533769272130375,22.333756048395827,True,Number of public record bankruptcies.
+credit_history_months,numeric,earliest_cr_line + issue_d,True,0,0.0,0.0018618611017839903,inf,True,"Credit history age at loan issue, in months."
+credit_history_years,numeric,earliest_cr_line + issue_d,True,0,0.0,0.004647802007943902,inf,True,"Credit history age at loan issue, in years."
+emp_length_years,numeric,emp_length,True,52,5.2,0.007145891065522436,1.0998317753356874,True,Parsed employment length in years.
+loan_to_income,numeric,loan_amnt + annual_inc,True,0,0.0,0.009510351649341775,67.29836436698196,True,Loan amount divided by annual income.
+installment_to_monthly_income,numeric,installment + annual_inc,True,0,0.0,0.0016678483364243046,inf,True,Monthly payment burden relative to monthly income.
+revol_bal_income_ratio,numeric,revol_bal + annual_inc,True,0,0.0,0.02202230413381634,3.26388226922343,True,Revolving balance relative to annual income.
+credit_stress_index,numeric,dti + revol_util + installment_to_monthly_income,True,1,0.1,0.008462698365387489,inf,True,"Composite stress proxy combining debt, utilization, and payment burden."
+has_mort_acc,numeric,mort_acc,True,0,0.0,0.0,2.2512427654638913,True,Indicator for at least one mortgage account.
+has_pub_rec,numeric,pub_rec,True,0,0.0,0.0,9.659585744495015,True,Indicator for at least one public record.
+has_pub_rec_bankruptcies,numeric,pub_rec_bankruptcies,True,0,0.0,0.017493588967645746,27.540682956634775,True,Indicator for at least one bankruptcy record.
+mort_acc_missing,numeric,mort_acc,True,0,0.0,0.0010987151355252855,1.275812435959576,True,Missingness indicator for mortgage account count.
+pub_rec_missing,numeric,pub_rec,True,0,0.0,0.0,,True,Missingness indicator for public record count.
+pub_rec_bankruptcies_missing,numeric,pub_rec_bankruptcies,True,0,0.0,0.00602396544598327,,True,Missingness indicator for bankruptcy count.
+bankruptcy_missing,numeric,pub_rec_bankruptcies,True,0,0.0,0.0,,True,Business-friendly alias for bankruptcy missingness.
+emp_length_missing,numeric,emp_length,True,0,0.0,0.0005485789225236903,1.1032739166605479,True,Missingness indicator for employment length.
+revol_util_missing,numeric,revol_util,True,0,0.0,0.013454151740785125,inf,True,Missingness indicator for revolving utilization.
+grade,categorical,raw,False,0,0.0,0.04035439689786492,,True,Loan grade assigned by underwriting/pricing.
+sub_grade,categorical,raw,False,0,0.0,0.05729720242743443,,True,Detailed loan sub-grade.
+home_ownership,categorical,raw,False,0,0.0,0.001728271799728608,,True,Borrower home ownership category.
+verification_status,categorical,raw,False,0,0.0,0.0021170152543095733,,True,Income verification status.
+purpose,categorical,raw,False,0,0.0,0.01819102253358128,,True,Borrower-stated loan purpose.
+initial_list_status,categorical,raw,False,0,0.0,0.00029386204412720773,,True,Initial listing status.
+application_type,categorical,raw,False,0,0.0,0.0017602434628675176,,True,"Individual, joint, or direct-pay application type."
+address_state,categorical,address,True,0,0.0,0.0371219019232356,,True,State extracted from borrower address.
+zip3,categorical,address,True,0,0.0,0.23649760201459802,,True,First three digits of ZIP code extracted from address.

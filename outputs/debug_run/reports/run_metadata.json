@@ -1,0 +1,52 @@
+{
+  "run_timestamp": "2026-06-17T02:20:14",
+  "python_version": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "package_versions": {
+    "pandas": "3.0.1",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.9.0",
+    "matplotlib": null,
+    "joblib": "1.5.3",
+    "xgboost": null,
+    "lightgbm": null,
+    "catboost": null,
+    "shap": null
+  },
+  "dataset_path": "logistic_regression.csv",
+  "dataset_hash_sha256": "7e63af47a810b1f5d8304108d606a4788c671efc992d23c05751611a7d4c1fda",
+  "random_seed": 42,
+  "row_count_after_cleaning": 1000,
+  "feature_count": 38,
+  "target_default_rate": 0.221,
+  "models_trained": [
+    "logistic_regression"
+  ],
+  "champion_model": "logistic_regression",
+  "cli_args": {
+    "input": "logistic_regression.csv",
+    "output_dir": "outputs\\debug_run",
+    "test_size": 0.2,
+    "random_state": 42,
+    "sample_rows": 1000,
+    "quick": true,
+    "tune": false,
+    "tuning_iter": null,
+    "tuning_sample_rows": null,
+    "drop_policy_features": false,
+    "skip_optional_models": true,
+    "models": [
+      "logistic_regression"
+    ],
+    "parallel_models": true,
+    "cv_folds": 5,
+    "skip_cross_validation": true,
+    "cv_sample_rows": null,
+    "skip_shap": true,
+    "min_category_frequency": 0.005,
+    "save_models": false,
+    "thresholds": "0.05,0.10,0.15,0.20,0.25,0.30,0.35,0.40,0.45,0.50,0.55,0.60,0.65,0.70,0.75,0.80,0.85,0.90",
+    "manual_review_lower": 0.15,
+    "reject_threshold": 0.25
+  }
+}

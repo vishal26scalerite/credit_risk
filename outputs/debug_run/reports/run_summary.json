@@ -1,0 +1,16 @@
+{
+  "input_file": "logistic_regression.csv",
+  "output_dir": "outputs\\debug_run",
+  "rows": 1000,
+  "features": 38,
+  "models": [
+    "logistic_regression"
+  ],
+  "best_model_by_pr_auc": "logistic_regression",
+  "skipped_models": [
+    "xgboost (skipped by user)",
+    "lightgbm (skipped by user)",
+    "catboost (skipped by user)"
+  ],
+  "tuning_enabled": false
+}

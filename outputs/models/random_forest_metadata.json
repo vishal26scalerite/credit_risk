@@ -2,7 +2,7 @@
   "model_name": "random_forest",
   "version": "1.0",
   "status": "challenger",
-  "training_timestamp": "2026-06-12T18:00:05",
+  "training_timestamp": "2026-06-17T02:48:42",
   "features": [
     "loan_amnt",
     "term_months",
@@ -69,18 +69,12 @@
     "model": "random_forest",
     "accuracy": 0.7951922834128727,
     "balanced_accuracy": 0.8037254029109258,
-    "roc_auc": 0.9049549902735892,
-    "pr_auc_default": 0.7724895883581908,
     "precision_default": 0.48683655872772563,
     "recall_default": 0.8177663340843258,
     "f1_default": 0.610329089598847,
-    "log_loss": 0.4161516894604662,
+    "roc_auc": 0.9049549902735892,
+    "pr_auc_default": 0.7724895883581908,
     "brier_score": 0.13248916899158286,
-    "mcc": 0.5131764130445592,
-    "cohen_kappa": 0.4832731039472369,
-    "tn": 50280,
-    "fp": 13391,
-    "fn": 2831,
-    "tp": 12704
+    "log_loss": 0.4161516894604662
   }
 }

@@ -2,7 +2,7 @@
   "model_name": "decision_tree",
   "version": "1.0",
   "status": "challenger",
-  "training_timestamp": "2026-06-12T18:00:05",
+  "training_timestamp": "2026-06-17T02:48:42",
   "features": [
     "loan_amnt",
     "term_months",
@@ -63,18 +63,12 @@
     "model": "decision_tree",
     "accuracy": 0.7583516400272706,
     "balanced_accuracy": 0.7886214708388108,
-    "roc_auc": 0.8918180372603276,
-    "pr_auc_default": 0.7033528526301516,
     "precision_default": 0.4392176698701737,
     "recall_default": 0.8384293530737046,
     "f1_default": 0.5764549679132551,
-    "log_loss": 0.3689930854069852,
+    "roc_auc": 0.8918180372603276,
+    "pr_auc_default": 0.7033528526301516,
     "brier_score": 0.13040935090893277,
-    "mcc": 0.47359806521152126,
-    "cohen_kappa": 0.4296320401027821,
-    "tn": 47041,
-    "fp": 16630,
-    "fn": 2510,
-    "tp": 13025
+    "log_loss": 0.3689930854069852
   }
 }

@@ -1,0 +1,4 @@
+model_name,version,training_date,dataset_version,roc_auc,pr_auc,best_threshold,status
+logistic_regression,1.0,2026-06-17,7e63af47a810b1f5,0.8283799533799534,0.6565186293995887,0.4,recommended
+random_forest,1.0,2026-06-17,7e63af47a810b1f5,0.6366550116550117,0.3430604626880957,,candidate
+decision_tree,1.0,2026-06-17,7e63af47a810b1f5,0.6221590909090909,0.2883823604324149,,candidate

@@ -1,4 +1,7 @@
 model,role,pr_auc_default,roc_auc,brier_score,explainability,deployment_complexity,rationale
-logistic_regression,Champion,0.7830790694560574,0.9080578484918225,0.122987990802875,High,Low,Strong baseline; easiest to explain and deploy.
+lightgbm,Champion,0.7848506950624818,0.9086673392752715,0.12236114194590712,Medium,Medium,Fast gradient boosting challenger.
+logistic_regression,Challenger,0.7830790694560574,0.9080578484918225,0.122987990802875,High,Low,Strong baseline; easiest to explain and deploy.
+catboost,Challenger,0.782492544502291,0.9073689251963433,0.12352813155686676,Medium,Medium,Strong categorical handling; useful challenger for mixed feature sets.
 random_forest,Challenger,0.7724895883581908,0.9049549902735892,0.13248916899158286,Medium,Medium,Robust ensemble with moderate explainability.
+xgboost,Challenger,0.7715816657183652,0.9018790466442554,0.08376175910234451,Medium,Medium-High,Often strong performance; requires careful monitoring.
 decision_tree,Challenger,0.7033528526301516,0.8918180372603276,0.13040935090893277,Medium,Low,Readable nonlinear baseline but can be unstable.

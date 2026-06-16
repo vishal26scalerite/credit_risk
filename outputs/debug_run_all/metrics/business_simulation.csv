@@ -1,0 +1,7 @@
+scenario,approved_count,approval_rate,default_rate_among_approved
+Approve everyone,200,1.0,0.22
+Reject >15% PD,80,0.4,0.05
+Reject >25% PD,110,0.55,0.07272727272727272
+Three-way: approve band,80,0.4,0.05
+Three-way: manual review band,30,0.15,0.13333333333333333
+Three-way: reject band,90,0.45,0.4

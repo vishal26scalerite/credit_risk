@@ -1,5 +1,5 @@
 {
-  "run_timestamp": "2026-06-12T18:00:05",
+  "run_timestamp": "2026-06-17T02:48:42",
   "python_version": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
   "platform": "Windows-11-10.0.26200-SP0",
   "package_versions": {
@@ -8,12 +8,12 @@
     "scikit-learn": "1.9.0",
     "matplotlib": "3.11.0",
     "joblib": "1.5.3",
-    "xgboost": null,
-    "lightgbm": null,
-    "catboost": null,
-    "shap": null
+    "xgboost": "3.2.0",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.10",
+    "shap": "0.52.0"
   },
-  "dataset_path": "C:\\Users\\ASUS\\Downloads\\logistic_regression.csv",
+  "dataset_path": "logistic_regression.csv",
   "dataset_hash_sha256": "7e63af47a810b1f5d8304108d606a4788c671efc992d23c05751611a7d4c1fda",
   "random_seed": 42,
   "row_count_after_cleaning": 396030,
@@ -22,11 +22,14 @@
   "models_trained": [
     "logistic_regression",
     "decision_tree",
-    "random_forest"
+    "random_forest",
+    "xgboost",
+    "lightgbm",
+    "catboost"
   ],
-  "champion_model": "logistic_regression",
+  "champion_model": "lightgbm",
   "cli_args": {
-    "input": "C:\\Users\\ASUS\\Downloads\\logistic_regression.csv",
+    "input": null,
     "output_dir": "outputs",
     "test_size": 0.2,
     "random_state": 42,
@@ -37,10 +40,12 @@
     "tuning_sample_rows": null,
     "drop_policy_features": false,
     "skip_optional_models": false,
+    "models": null,
+    "parallel_models": false,
     "cv_folds": 5,
     "skip_cross_validation": false,
     "cv_sample_rows": null,
-    "skip_shap": true,
+    "skip_shap": false,
     "min_category_frequency": 0.005,
     "save_models": true,
     "thresholds": "0.05,0.10,0.15,0.20,0.25,0.30,0.35,0.40,0.45,0.50,0.55,0.60,0.65,0.70,0.75,0.80,0.85,0.90",

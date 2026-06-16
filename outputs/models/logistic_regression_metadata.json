@@ -1,8 +1,8 @@
 {
   "model_name": "logistic_regression",
   "version": "1.0",
-  "status": "champion",
-  "training_timestamp": "2026-06-12T18:00:05",
+  "status": "challenger",
+  "training_timestamp": "2026-06-17T02:48:42",
   "features": [
     "loan_amnt",
     "term_months",
@@ -64,18 +64,12 @@
     "model": "logistic_regression",
     "accuracy": 0.8019089462919475,
     "balanced_accuracy": 0.8066378380368664,
-    "roc_auc": 0.9080578484918225,
-    "pr_auc_default": 0.7830790694560574,
     "precision_default": 0.4969558898621313,
     "recall_default": 0.8144190537495977,
     "f1_default": 0.6172610625945261,
-    "log_loss": 0.3533701482267384,
+    "roc_auc": 0.9080578484918225,
+    "pr_auc_default": 0.7830790694560574,
     "brier_score": 0.122987990802875,
-    "mcc": 0.5214160790267929,
-    "cohen_kappa": 0.49398918337433884,
-    "tn": 50864,
-    "fp": 12807,
-    "fn": 2883,
-    "tp": 12652
+    "log_loss": 0.3533701482267384
   }
 }

@@ -1,0 +1,5 @@
+scenario,approval_rate,rejection_rate,expected_default_rate,good_loans_rejected,bad_loans_avoided,good_loans_rejected_rate,bad_loans_avoided_rate,approved_count,rejected_count
+Approve everyone,1.0,0.0,0.22,0,0,0.0,0.0,200,0
+Reject >15% PD,0.4,0.6,0.05,80,40,0.5128205128205128,0.9090909090909091,80,120
+Reject >25% PD,0.55,0.45,0.07272727272727272,54,36,0.34615384615384615,0.8181818181818182,110,90
+Reject configured reject threshold,0.55,0.45,0.07272727272727272,54,36,0.34615384615384615,0.8181818181818182,110,90

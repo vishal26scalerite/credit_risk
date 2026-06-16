@@ -1,0 +1,11 @@
+feature,decision,reason,business_justification
+emp_title,removed,High-cardinality free text with noisy employer spellings.,Hard to govern and unstable across future applicants.
+title,removed,Free-text borrower-provided loan title overlaps with purpose.,"Baseline model should use stable, explainable fields first."
+address,transformed,Raw address is personally identifying and high-cardinality.,Only state and zip3 are retained for portfolio/geography signals.
+issue_d,"removed from model, retained for stability testing",Loan issue date can encode temporal portfolio drift.,"Use for time validation, not as a direct approval feature."
+earliest_cr_line,transformed,Raw date converted into credit_history_months/years at issue date.,Age of credit history is interpretable and reproducible.
+loan_status,target only,Outcome label.,Never included as an input feature.
+grade,kept,Useful for post-origination risk analytics.,"Can be appropriate for portfolio monitoring, not necessarily application underwriting."
+sub_grade,kept,Useful for post-origination risk analytics.,"Can be appropriate for portfolio monitoring, not necessarily application underwriting."
+int_rate,kept,Useful for post-origination risk analytics.,"Can be appropriate for portfolio monitoring, not necessarily application underwriting."
+installment,kept,Useful for post-origination risk analytics.,"Can be appropriate for portfolio monitoring, not necessarily application underwriting."
