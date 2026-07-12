@@ -33,6 +33,17 @@ def stringify_param(value: Any) -> Any:
     return str(value)
 
 
+def public_path(path: Any) -> str:
+    """Return a GitHub-safe path for reports and metadata."""
+
+    path_obj = Path(path)
+    try:
+        shown = path_obj.resolve().relative_to(Path.cwd().resolve())
+    except (OSError, ValueError):
+        shown = Path(path_obj.name)
+    return str(shown).replace("\\", "/")
+
+
 def markdown_table(df: Any, max_rows: int = 20, float_digits: int = 4) -> str:
     if df is None or len(df) == 0:
         return "_None found._"

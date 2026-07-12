@@ -1,7 +1,7 @@
-# LoanTap Credit Risk ML Report
+﻿# LoanTap Credit Risk ML Report
 
 Generated: 2026-06-12 17:04:48
-Input file: `C:\Users\ASUS\Downloads\logistic_regression.csv`
+Input file: `logistic_regression.csv`
 
 ## Executive observations
 
@@ -207,3 +207,4 @@ Best model by default-class PR AUC: `logistic_regression`. For credit risk, comp
 - Compare a policy-feature-free model with the default model to understand whether grade/rate information is leaking underwriting decisions.
 - Consider text/NLP features from `title` or normalized job groups from `emp_title` only after establishing a strong baseline.
 - Add fairness and stability checks across geography, term, home ownership, and income bands before deployment.
+

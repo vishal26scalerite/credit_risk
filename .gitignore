@@ -1,0 +1,29 @@
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local IDE/agent state
+.idea/
+.agents/
+.codex/
+
+# Local raw data and notebooks
+logistic_regression.csv
+data/
+notebooks/
+
+# Generated local experiment runs
+outputs/debug_run/
+outputs/debug_run_all/
+outputs/studio_runs/
+
+# Large or local-only reports/data extracts
+outputs/data/
+outputs/*.csv
+
+# Accidental scratch files
+Any
+Dict[str
+python
+threshold).astype(int)

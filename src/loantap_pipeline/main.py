@@ -48,7 +48,12 @@ from loantap_pipeline.reports import (
     write_time_stability_report,
     write_data_audit_artifacts,
 )
-from loantap_pipeline.utils import create_output_dirs, parse_thresholds, to_jsonable
+from loantap_pipeline.utils import (
+    create_output_dirs,
+    parse_thresholds,
+    public_path,
+    to_jsonable,
+)
 
 
 def main() -> None:
@@ -165,8 +170,8 @@ def main() -> None:
     )
 
     summary = {
-        "input_file": str(input_path),
-        "output_dir": str(output_dir),
+        "input_file": public_path(input_path),
+        "output_dir": public_path(output_dir),
         "rows": int(raw_df.shape[0]),
         "features": int(X.shape[1]),
         "models": list(results.keys()),

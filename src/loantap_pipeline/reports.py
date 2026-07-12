@@ -19,6 +19,7 @@ from loantap_pipeline.modeling import evaluate_model
 from loantap_pipeline.utils import (
     file_sha256,
     markdown_table,
+    public_path,
     recommendation_for_pd,
     risk_grade_for_probability,
     safe_percent,
@@ -239,7 +240,7 @@ def write_report(
         "# LoanTap Credit Risk ML Report",
         "",
         f"Generated: {pd.Timestamp.now().strftime('%Y-%m-%d %H:%M:%S')}",
-        f"Input file: `{input_path}`",
+        f"Input file: `{public_path(input_path)}`",
         "",
         "## Executive observations",
         "",
@@ -939,6 +940,11 @@ def write_run_metadata(
     models: Dict[str, Any],
     best_model_name: str,
 ) -> None:
+    cli_args = vars(args).copy()
+    for key in ["input", "output_dir"]:
+        if cli_args.get(key) is not None:
+            cli_args[key] = public_path(cli_args[key])
+
     metadata = {
         "run_timestamp": pd.Timestamp.now().isoformat(timespec="seconds"),
         "python_version": sys.version,
@@ -956,7 +962,7 @@ def write_run_metadata(
                 "shap",
             ]
         ),
-        "dataset_path": str(input_path),
+        "dataset_path": public_path(input_path),
         "dataset_hash_sha256": file_sha256(input_path),
         "random_seed": args.random_state,
         "row_count_after_cleaning": int(len(X)),
@@ -964,7 +970,7 @@ def write_run_metadata(
         "target_default_rate": float(y.mean()),
         "models_trained": list(models.keys()),
         "champion_model": best_model_name,
-        "cli_args": vars(args),
+        "cli_args": cli_args,
     }
     (dirs["reports"] / "run_metadata.json").write_text(
         json.dumps(to_jsonable(metadata), indent=2), encoding="utf-8"

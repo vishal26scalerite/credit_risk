@@ -8,5 +8,6 @@ __all__ = [
     "modeling",
     "preprocessing",
     "reports",
+    "serving",
     "utils",
 ]

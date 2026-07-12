@@ -189,7 +189,6 @@ def find_input_path(user_path: Optional[Path]) -> Path:
     candidates = [
         Path("logistic_regression.csv"),
         Path.home() / "Downloads" / "logistic_regression.csv",
-        Path(r"C:\Users\ASUS\Downloads\logistic_regression.csv"),
     ]
     for candidate in candidates:
         if candidate.exists():

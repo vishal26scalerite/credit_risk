@@ -1,5 +1,5 @@
-{
-  "input_file": "C:\\Users\\ASUS\\Downloads\\logistic_regression.csv",
+﻿{
+  "input_file": "logistic_regression.csv",
   "output_dir": "outputs",
   "rows": 396030,
   "features": 34,
