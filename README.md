@@ -134,12 +134,4 @@ Optional environment variables:
 - `CREDIT_RISK_THRESHOLD`: override the model decision threshold.
 - `CREDIT_RISK_API_URL`: Streamlit backend URL, default `http://127.0.0.1:5000`.
 
-## Resume Positioning
 
-Suggested resume bullets:
-
-- Built a credit risk model development workbench to train, validate, compare, govern, and serve loan default prediction models.
-- Compared logistic regression, decision tree, random forest, XGBoost, LightGBM, and CatBoost models using ROC AUC, PR AUC, calibration, and threshold analysis.
-- Deployed model artifacts behind a Flask API and created a Streamlit Model Studio for training launches, validation review, threshold tuning, registry inspection, and batch scoring.
-- Translated model scores into business decisions with threshold tuning, manual-review bands, expected-loss estimates, and portfolio-level risk summaries.
-- Added leakage review, feature documentation, model registry artifacts, and optional policy-feature removal for pre-pricing scoring.
